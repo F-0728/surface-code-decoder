@@ -1,0 +1,31 @@
+library/
+
+*.out
+
+# --- build artifacts (C/C++) ---
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.dSYM/
+
+# --- common build dirs ---
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile.user
+
+# --- experiment outputs ---
+err-rate/
+elapsed-time/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
